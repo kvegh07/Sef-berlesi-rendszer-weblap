@@ -1,0 +1,29 @@
+<div class="container mt-4">
+  <h2>Aktuális bérlések</h2>
+  <table class="table table-striped table-hover mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Ügyfél neve</th>
+        <th>Séf ID</th>
+        <th>Kezdés</th>
+        <th>Vége</th>
+        <th>Összeg (Ft)</th>
+        <th>Műveletek</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of berlesek">
+        <td>{{ b.id }}</td>
+        <td>{{ b.customer_name }}</td>
+        <td>{{ b.chef_id }}</td>
+        <td>{{ b.start_date }}</td>
+        <td>{{ b.end_date }}</td>
+        <td>{{ b.total_price | number }}</td>
+        <td>
+          <button class="btn btn-danger btn-sm" (click)="delete(b.id!)">Törlés</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

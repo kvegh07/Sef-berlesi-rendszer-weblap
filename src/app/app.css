@@ -1,0 +1,17 @@
+.bg-chef-green {
+    background-color: rgb(114, 221, 120) !important;
+}
+
+.btn-chef {
+    background-color: rgb(114, 221, 120);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
